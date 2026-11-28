@@ -11,7 +11,7 @@
 </p>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Dancing+Script&weight=600&size=22&pause=1000&color=F9A8D4&center=true&vCenter=true&width=650&height=40&lines=Java+%7C+Spring+Boot+%7C+REST+APIs;Microservices+%7C+Docker+%7C+React;Always+learning%2C+always+growing" alt="Java | Spring Boot | REST APIs" />
+  <img src="https://readme-typing-svg.demolab.com?font=Dancing+Script&weight=600&size=22&pause=1000&color=F9A8D4&center=true&vCenter=true&width=650&height=40&lines=Java+%7C+Spring+Boot+%7C+REST+APIs;Microservices+%7C+Docker+%7C+React;Applied+ML+%7C+PyTorch+%7C+Transformers;Always+learning%2C+always+growing" alt="Java | Spring Boot | REST APIs" />
 </p>
 
 <p align="center">
@@ -27,6 +27,7 @@
 - 🎓 Systems Engineering student at **Universidad de Ibagué**.
 - 💻 Focused on **backend development with Java and Spring Boot**: REST APIs, Spring Security with OAuth2/JWT, JPA, microservices behind an API Gateway, and Docker.
 - 🧪 I write unit and controller tests (JUnit 5, Mockito, `@WebMvcTest`) and work in teams with Git Flow, pull requests and Conventional Commits.
+- 🤖 I also build applied **machine learning** projects in Python: a calibrated Spanish sentiment agent (BETO) and a vision-attention study (CBAM vs. DeiT-Tiny), with reproducible experiments.
 - 🌎 Bilingual: **Spanish / English (IELTS B2)**.
 - 🌷 Looking for **internships and junior software development roles**.
 
@@ -37,8 +38,10 @@
 | Project | What it is | Stack |
 |---|---|---|
 | 🌸 **[Marketplace de Orquídeas](https://github.com/Rosa-SDev/Marketplace_Orquideas)** | E-commerce for a family orchid business in Ibagué. My part: Google OAuth2 + JWT authentication, cart with temporary stock reservation, Wompi payments, admin panel and backend tests. | Java 21 · Spring Boot 3 · MySQL · React |
-| 🍽️ **[Restaurante Microservicios](https://github.com/Rosa-SDev/restaurante-microservicios)** | Restaurant management system split into Spring Boot microservices. My part: API Gateway with JWT validation and role-based access, Dockerfile, security tests and API documentation. | Spring Boot · Spring Cloud Gateway · Docker · Kubernetes |
-| 🕯️ **[Kandela](https://github.com/Rosa-SDev/kandela)** *(in progress)* | Restaurant suite on top of those microservices: Angular admin, React POS and kitchen display. My part: orders and tables admin, reservations flow and backend services. | Angular · React · TypeScript · Spring Boot |
+| 🍽️ **[Restaurante Microservicios](https://github.com/Rosa-SDev/restaurante-microservicios)** | Restaurant management system split into Spring Boot microservices. My part: API Gateway with RS256 JWT validation and role-based access, Keycloak OAuth 2.0 routes for payments, the GitHub Actions CI/CD pipeline (build, publish to GHCR, deploy to Kubernetes), Dockerfiles, security tests and API documentation. | Spring Boot · Spring Cloud Gateway · Keycloak · Docker · Kubernetes · GitHub Actions |
+| 🕯️ **[Kandela](https://github.com/Rosa-SDev/kandela)** · [live demo](https://kandela-admin-app.web.app) | Restaurant suite on top of those microservices: Angular admin, React POS and kitchen display; customer reviews are classified by SentiTriage-ES. My part: orders and tables admin, reservations flow, menu service migrated to MongoDB with Testcontainers tests, OpenAPI docs and the review integration. | Angular · React · TypeScript · Spring Boot · MongoDB |
+| 💬 **[SentiTriage-ES](https://github.com/Rosa-SDev/sentitriage-es)** | Spanish sentiment agent that abstains when it is not confident: fine-tuned BETO, temperature scaling and selective classification. Macro-F1 68.8 on the UMSAB Spanish test set, evaluated under domain shift on Colombian restaurant reviews and served with FastAPI. Pair academic project. | Python · PyTorch · Hugging Face Transformers · scikit-learn · FastAPI |
+| ☕ **[Coffee Rust: CBAM vs. DeiT-Tiny](https://github.com/Rosa-SDev/roya-cafe-cbam-vs-deit)** | Compares convolutional attention (CBAM) with a Vision Transformer (DeiT-Tiny) to classify coffee leaf rust severity (RoCoLe): 69 reproducible runs, plant-level bootstrap and Grad-CAM interpretability. Team academic project. | Python · PyTorch · timm |
 | 🐳 **[FullStack DevOps Project](https://github.com/Rosa-SDev/FullStack-DevOps-Project)** | Multi-container app with Docker Compose; image published on Docker Hub. | Python · Flask · PostgreSQL · Docker |
 | 📚 **[Book Rating Analysis](https://github.com/Rosa-SDev/book-rating-analysis)** | Data analysis of the Book-Crossing dataset: ETL, exploratory analysis and scikit-learn models compared against baselines. Pair academic project; I wrote all the code. | Python · pandas · scikit-learn · matplotlib |
 
@@ -53,17 +56,17 @@
 
 ### <img src="https://readme-typing-svg.demolab.com?font=Dancing+Script&weight=600&size=24&duration=1&pause=99999&color=FBCFE8&vCenter=true&width=320&height=38&lines=Frameworks+%26+Libraries" alt="Frameworks & Libraries" />
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=spring,react,angular,flask&theme=light" alt="Spring, React, Angular, Flask" />
+  <img src="https://skillicons.dev/icons?i=spring,react,angular,flask,fastapi,pytorch,sklearn&theme=light" alt="Spring, React, Angular, Flask, FastAPI, PyTorch, scikit-learn" />
 </p>
 
 ### <img src="https://readme-typing-svg.demolab.com?font=Dancing+Script&weight=600&size=24&duration=1&pause=99999&color=FBCFE8&vCenter=true&width=180&height=38&lines=Databases" alt="Databases" />
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=mysql,postgres&theme=light" alt="MySQL, PostgreSQL" />
+  <img src="https://skillicons.dev/icons?i=mysql,postgres,mongodb&theme=light" alt="MySQL, PostgreSQL, MongoDB" />
 </p>
 
 ### <img src="https://readme-typing-svg.demolab.com?font=Dancing+Script&weight=600&size=24&duration=1&pause=99999&color=FBCFE8&vCenter=true&width=250&height=38&lines=Cloud+%26+DevOps" alt="Cloud & DevOps" />
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=aws,docker,vercel,railway&theme=light" alt="AWS, Docker, Vercel, Railway" />
+  <img src="https://skillicons.dev/icons?i=aws,docker,kubernetes,githubactions,vercel,railway&theme=light" alt="AWS, Docker, Kubernetes, GitHub Actions, Vercel, Railway" />
 </p>
 
 ### <img src="https://readme-typing-svg.demolab.com?font=Dancing+Script&weight=600&size=24&duration=1&pause=99999&color=FBCFE8&vCenter=true&width=140&height=38&lines=Tools" alt="Tools" />
@@ -76,8 +79,6 @@
 ## <img src="https://readme-typing-svg.demolab.com?font=Dancing+Script&weight=700&size=34&duration=1&pause=99999&color=F9A8D4&vCenter=true&width=360&height=50&lines=Currently+Learning" alt="Currently Learning" />
 
 - 📊 **Google Data Analytics Professional Certificate** (Coursera).
-- 🧩 Angular and TypeScript for frontend modules.
-- 🔁 CI/CD with GitHub Actions.
 
 ---
 
