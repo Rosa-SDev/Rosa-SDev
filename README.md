@@ -28,6 +28,7 @@
 - 💻 Focused on **backend development with Java and Spring Boot**: REST APIs, Spring Security with OAuth2/JWT, JPA, microservices behind an API Gateway, and Docker.
 - 🧪 I write unit and controller tests (JUnit 5, Mockito, `@WebMvcTest`) and work in teams with Git Flow, pull requests and Conventional Commits.
 - 🤖 I also build applied **machine learning** projects in Python: a calibrated Spanish sentiment agent (BETO) and a vision-attention study (CBAM vs. DeiT-Tiny), with reproducible experiments.
+- 🧠 I build **LLM applications where the model interprets and code decides**: tool calling with human approval, MCP servers, and evaluation against labelled message sets (Spring AI, Gemini, Ollama).
 - 🌎 Bilingual: **Spanish / English (IELTS B2)**.
 - 🌷 Looking for **internships and junior software development roles**.
 
@@ -37,6 +38,7 @@
 
 | Project | What it is | Stack |
 |---|---|---|
+| 🍪 **[Order Intake Agent](https://github.com/Rosa-SDev/order-intake-agent)** | Turns free-text, WhatsApp-style orders for a small cookie business into validated draft orders. The LLM only interprets; prices, stock and confirmation are deterministic code, and only the owner confirms. Tool-calling agent with gated tools, read-only MCP server, approval page, message recovery and idempotency, and an evaluation on 114 messages with two models (Gemini 98.0%, local qwen2.5:7b 81.6%, three runs each with Wilson intervals). Individual project. | Java 21 · Spring Boot 4 · Spring AI · PostgreSQL · MCP · Ollama |
 | 🌸 **[Marketplace de Orquídeas](https://github.com/Rosa-SDev/Marketplace_Orquideas)** | E-commerce for a family orchid business in Ibagué. My part: Google OAuth2 + JWT authentication, cart with temporary stock reservation, Wompi payments, admin panel and backend tests. | Java 21 · Spring Boot 3 · MySQL · React |
 | 🍽️ **[Restaurante Microservicios](https://github.com/Rosa-SDev/restaurante-microservicios)** | Restaurant management system split into Spring Boot microservices. My part: API Gateway with RS256 JWT validation and role-based access, Keycloak OAuth 2.0 routes for payments, the GitHub Actions CI/CD pipeline (build, publish to GHCR, deploy to Kubernetes), Dockerfiles, security tests and API documentation. | Spring Boot · Spring Cloud Gateway · Keycloak · Docker · Kubernetes · GitHub Actions |
 | 🕯️ **[Kandela](https://github.com/Rosa-SDev/kandela)** · [live demo](https://kandela-admin-app.web.app) | Restaurant suite on top of those microservices: Angular admin, React POS and kitchen display; customer reviews are classified by SentiTriage-ES. My part: orders and tables admin, reservations flow, menu service migrated to MongoDB with Testcontainers tests, OpenAPI docs and the review integration. | Angular · React · TypeScript · Spring Boot · MongoDB |
